@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поиск счёта — Lumen Demo Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="notice">Учебный прототип · все данные вымышленные</div>
+
+  <main class="center">
+    <section class="card search-card">
+      <header class="brand">
+        <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" fill="none" stroke="#6ee7f9" stroke-width="3"/>
+          <circle cx="24" cy="24" r="8" fill="#6ee7f9"/>
+          <circle cx="38" cy="10" r="5" fill="#fff"/>
+        </svg>
+        <span>Lumen <small>Demo Bank</small></span>
+      </header>
+
+      <h1>Поиск счёта</h1>
+      <p class="muted">Рабочее место сотрудника</p>
+
+      <form id="searchForm" novalidate>
+        <label for="iban">IBAN клиента</label>
+        <input id="iban" type="text" maxlength="29" autocomplete="off"
+               spellcheck="false" placeholder="SK00 0000 0000 0000 0000 0000"
+               aria-describedby="error">
+        <p id="error" class="error" role="alert"></p>
+        <button type="submit">Найти счёт</button>
+      </form>
+
+      <p class="hint">Тестовые IBAN:<br>
+        SK17 9999 0000 0012 3456 7890<br>
+        SK22 9999 0000 0098 7654 3210
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
