@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Данные счёта — Lumen Demo Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="notice">Учебный прототип · все данные вымышленные</div>
+
+  <main class="center">
+    <section class="card account-card" id="account" hidden>
+      <header class="top">
+        <div class="brand">
+          <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="#6ee7f9" stroke-width="3"/>
+            <circle cx="24" cy="24" r="8" fill="#6ee7f9"/>
+            <circle cx="38" cy="10" r="5" fill="#fff"/>
+          </svg>
+          <span>Lumen <small>Demo Bank</small></span>
+        </div>
+        <a class="back" href="index.html">← Новый поиск</a>
+      </header>
+
+      <div class="title-row">
+        <div>
+          <h1 id="owner"></h1>
+          <p class="muted" id="accountIban"></p>
+        </div>
+        <span class="status" id="status"></span>
+      </div>
+
+      <div class="grid">
+        <div class="tile"><span>Баланс</span><strong id="balance"></strong></div>
+        <div class="tile"><span>Доступно</span><strong id="available"></strong></div>
+        <div class="tile"><span>Заблокировано</span><strong id="blocked"></strong></div>
+      </div>
+
+      <dl class="details">
+        <div><dt>Тип счёта</dt><dd id="type"></dd></div>
+        <div><dt>Номер клиента</dt><dd id="clientId"></dd></div>
+        <div><dt>Дата открытия</dt><dd id="opened"></dd></div>
+        <div><dt>Проверка клиента</dt><dd id="check"></dd></div>
+      </dl>
+
+      <h2>Последние операции</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Дата</th><th>Описание</th><th>Сумма</th></tr></thead>
+          <tbody id="operations"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
